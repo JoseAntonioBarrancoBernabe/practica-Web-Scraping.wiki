@@ -1,13 +1,12 @@
 
 # Miembros del equipo.
-La actividad ha sido realizada de manera individual, por tanto :
+La actividad ha sido realizada de manera individual José Antonio Barranco Bernabé.
  
 
- Contribuciones                 | Firma
- -----------------------------  | ------------- 
-   Investigación previa         | José Antonio Barranco Bernabé. 
-   Redacción de las respuestas  | José Antonio Barranco Bernabé. 
-   Desarrollo código Integrante | José Antonio Barranco Bernabé. 
+## Descripción de los ficheros.
+   * Fichero con código Python bajo Jupyter Notebook : PRA1 Tipologia y ciclo de vida de los datos.ipynb.
+   * Fichero .CSV (fusionado manualmente) de los dos CSVs generados por código.
+
  
 
 
