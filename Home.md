@@ -1,6 +1,6 @@
 
 # Miembros del equipo.
-La actividad ha sido realizada de manera individual José Antonio Barranco Bernabé.
+La actividad ha sido realizada de manera individual por José Antonio Barranco Bernabé.
  
 
 ## Descripción de los ficheros.
